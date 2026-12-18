@@ -8,7 +8,7 @@
 
 <div align="center">
  
- 🔭 I’m currently working on **Web and Mobile Development with React and React native**
+ 🔭 I’m currently working on **Web Development**
 
  🎸 Fun fact **I'm also a guitar teacher and musician!**
 
